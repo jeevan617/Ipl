@@ -1,0 +1,17 @@
+/Users/karthikm/ipl-score-prediction-using-ann/
+├── backend/
+│   ├── data/                 # Dataset files
+│   ├── models/               # Trained model files
+│   ├── app.py                # Flask API
+│   ├── train_model.py        # Model training script
+│   ├── preprocess.py         # Data preprocessing utilities
+│   └── requirements.txt
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── App.js
+│   │   └── index.css
+│   └── package.json
+├── README.md
+└── .gitignore
